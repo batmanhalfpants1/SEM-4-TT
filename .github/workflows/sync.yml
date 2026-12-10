@@ -1,0 +1,44 @@
+name: Sync timetable
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - build_ics.py
+      - courses.json
+      - .github/workflows/sync.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild calendar from the Dynamic tt sheet
+        run: python build_ics.py
+
+      - name: Commit if the timetable changed
+        run: |
+          git config user.name "tt-sync"
+          git config user.email "tt-sync@users.noreply.github.com"
+          git add docs/ipm-classes.ics
+          if git diff --cached --quiet; then
+            echo "No timetable changes."
+          else
+            git commit -m "Sync timetable"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
