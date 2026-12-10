@@ -9,13 +9,13 @@
   },
   "extra_activity_minutes": 60,
   "courses": [
-    {"name": "Strategic Management", "code": "BBAT24S96", "short": "NMD", "faculty": "Prof. Mohemmad Naseef P", "surname": "Naseef", "credits": 3, "total": 36},
-    {"name": "Financial Management", "code": "BBAT24F04", "short": "NDP", "faculty": "Prof. Nandana Prabhu K P", "surname": "Prabhu", "credits": 3, "total": 36},
-    {"name": "Information Technology for Managers", "code": "BBAT24C99", "short": "PLU", "faculty": "Prof. Pallavi Upadhyaya", "surname": "Upadhyaya", "credits": 3, "total": 36},
-    {"name": "Human Resource Management", "code": "BBAT24H02", "short": "AMB", "faculty": "Prof. Anmol Basant", "surname": "Basant", "credits": 3, "total": 36},
-    {"name": "Operations Management", "code": "BBAT24B01", "short": "SRS", "faculty": "Prof. Sham Ranjan K C Shetty", "surname": "Shetty", "credits": 3, "total": 36},
-    {"name": "Business Research Methods", "code": "BBAT24A04", "short": "SDE", "faculty": "Prof. Sandhiya E", "surname": "Sandhiya", "credits": 3, "total": 36},
-    {"name": "Industry and Economic Analysis", "code": "BBAT24E97", "short": "SAL", "faculty": "Prof. Sarthak Agarwal", "surname": "Agarwal", "credits": 2, "total": 24},
-    {"name": "Sales and Negotiation Workshop", "code": "BBAT24V98", "short": "NRG", "faculty": "Prof. Narayanan Gopalakrishnan", "surname": "Gopalakrishnan", "credits": 2, "total": 24}
+    {"name": "Strategic Management", "code": "BBAT24S96", "short": "NMD", "faculty": "Prof. Mohemmad Naseef P", "surname": "Naseef", "credits": 3, "total": 36, "emoji": "🟥", "color": "#E53935", "css": "red"},
+    {"name": "Financial Management", "code": "BBAT24F04", "short": "NDP", "faculty": "Prof. Nandana Prabhu K P", "surname": "Prabhu", "credits": 3, "total": 36, "emoji": "🟩", "color": "#43A047", "css": "green"},
+    {"name": "Information Technology for Managers", "code": "BBAT24C99", "short": "PLU", "faculty": "Prof. Pallavi Upadhyaya", "surname": "Upadhyaya", "credits": 3, "total": 36, "emoji": "🟦", "color": "#1E88E5", "css": "dodgerblue"},
+    {"name": "Human Resource Management", "code": "BBAT24H02", "short": "AMB", "faculty": "Prof. Anmol Basant", "surname": "Basant", "credits": 3, "total": 36, "emoji": "🟪", "color": "#8E24AA", "css": "purple"},
+    {"name": "Operations Management", "code": "BBAT24B01", "short": "SRS", "faculty": "Prof. Sham Ranjan K C Shetty", "surname": "Shetty", "credits": 3, "total": 36, "emoji": "🟧", "color": "#FB8C00", "css": "darkorange"},
+    {"name": "Business Research Methods", "code": "BBAT24A04", "short": "SDE", "faculty": "Prof. Sandhiya E", "surname": "Sandhiya", "credits": 3, "total": 36, "emoji": "🟨", "color": "#FDD835", "css": "gold"},
+    {"name": "Industry and Economic Analysis", "code": "BBAT24E97", "short": "SAL", "faculty": "Prof. Sarthak Agarwal", "surname": "Agarwal", "credits": 2, "total": 24, "emoji": "🟫", "color": "#6D4C41", "css": "saddlebrown"},
+    {"name": "Sales and Negotiation Workshop", "code": "BBAT24V98", "short": "NRG", "faculty": "Prof. Narayanan Gopalakrishnan", "surname": "Gopalakrishnan", "credits": 2, "total": 24, "emoji": "⬛", "color": "#37474F", "css": "darkslategray"}
   ]
 }

@@ -116,7 +116,9 @@ def parse(text):
                     title = "%s - S%d" % (name.strip(), n)
                     desc = "Class %d" % n
                     key = norm(name)
+                    short = None
                 else:
+                    short = course["short"]
                     title = "%s - S%d - %s" % (course["name"], n, course["surname"])
                     desc = "\n".join([
                         course["faculty"],
@@ -128,6 +130,7 @@ def parse(text):
                     "uid": "%s-%d-%s@sem4tt" % (key, n, d.isoformat()),
                     "start": to_utc(d, sh, sm), "end": to_utc(d, eh, em),
                     "title": title, "desc": desc, "loc": CONFIG.get("venue", ""),
+                    "course": short,
                 })
             elif BREAK_RE.search(text_cell):
                 events.append({
@@ -205,19 +208,33 @@ def fmt(dt):
     return dt.strftime("%Y%m%dT%H%M%SZ")
 
 
-def to_ics(events):
+BY_SHORT = {c["short"]: c for c in CONFIG["courses"]}
+
+
+def to_ics(events, name=None, course=None, emoji=False):
+    """Render events as a calendar.
+
+    emoji=True puts each subject's colour square in front of its class titles
+    (one feed, colour visible in any view). course=<course dict> gives the
+    calendar itself that subject's colour, for the one-feed-per-subject files.
+    """
     lines = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
         "PRODID:-//SEM-4-TT Timetable Sync//EN",
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
-        "X-WR-CALNAME:" + esc(CONFIG["calendar_name"]),
+        "X-WR-CALNAME:" + esc(name or CONFIG["calendar_name"]),
         "X-WR-TIMEZONE:" + CONFIG["timezone"],
         "REFRESH-INTERVAL;VALUE=DURATION:PT15M",
         "X-PUBLISHED-TTL:PT15M",
     ]
+    if course:
+        lines += ["X-APPLE-CALENDAR-COLOR:" + course["color"], "COLOR:" + course["css"]]
     for e in events:
+        e = dict(e)
+        if emoji and e.get("course") in BY_SHORT:
+            e["title"] = "%s %s" % (BY_SHORT[e["course"]]["emoji"], e["title"])
         lines += ["BEGIN:VEVENT", "UID:" + e["uid"], "DTSTAMP:" + DTSTAMP]
         if "allday" in e:
             d = e["allday"]
@@ -248,8 +265,18 @@ def main():
         print("No events parsed; leaving the existing calendar untouched.")
         sys.exit(1)
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(to_ics(events), encoding="utf-8", newline="")
+    OUT.write_text(to_ics(events, emoji=True), encoding="utf-8", newline="")
     print("Wrote %d events to %s" % (len(events), OUT.relative_to(ROOT)))
+
+    # One feed per subject, so each can be given its own colour on the phone.
+    for c in CONFIG["courses"]:
+        mine = [e for e in events if e.get("course") == c["short"]]
+        path = OUT.parent / ("ipm-%s.ics" % c["short"].lower())
+        if not mine:
+            continue
+        path.write_text(to_ics(mine, name="%s - IPM Sem 4" % c["name"], course=c),
+                        encoding="utf-8", newline="")
+        print("Wrote %d events to %s" % (len(mine), path.relative_to(ROOT)))
 
 
 if __name__ == "__main__":

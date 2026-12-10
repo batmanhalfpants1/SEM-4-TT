@@ -7,10 +7,15 @@
 <style>
   body { font-family: -apple-system, system-ui, sans-serif; max-width: 34rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; color: #1d1d1f; }
   h1 { font-size: 1.5rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; margin-bottom: .25rem; }
   .sub { color: #6e6e73; margin-top: 0; }
   a.btn { display: inline-block; background: #0071e3; color: #fff; padding: .7rem 1.2rem; border-radius: .6rem; text-decoration: none; font-weight: 600; margin: 1rem 0 .5rem; }
   code { background: #f2f2f4; padding: .15rem .4rem; border-radius: .3rem; word-break: break-all; }
   ol li { margin-bottom: .4rem; }
+  ul.subjects { list-style: none; padding: 0; margin: .5rem 0; }
+  ul.subjects li { display: flex; align-items: center; gap: .6rem; padding: .45rem 0; border-bottom: 1px solid #ececef; }
+  .dot { width: .9rem; height: .9rem; border-radius: .25rem; flex: none; }
+  ul.subjects a { margin-left: auto; color: #0071e3; text-decoration: none; font-weight: 600; white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -21,11 +26,26 @@
 
 <p>Or copy this link into Calendar &gt; Add Subscription Calendar:</p>
 <p><code>https://batmanhalfpants1.github.io/SEM-4-TT/ipm-classes.ics</code></p>
+<p>Every class title starts with its subject's colour square, so you can tell subjects apart at a glance.</p>
 
 <ol>
   <li>Tap the button above (or paste the link) and choose Subscribe.</li>
   <li>Make sure the calendar is ticked in the Calendars list.</li>
   <li>Optional: Settings &gt; Apps &gt; Calendar &gt; Calendar Accounts &gt; Fetch New Data &gt; Every 15 minutes.</li>
 </ol>
+
+<h2>Full-colour blocks: one calendar per subject</h2>
+<p class="sub">iPhone gives a whole calendar one colour, so for coloured blocks subscribe to the subjects separately instead of the combined calendar above. Do not use both, or classes show twice.</p>
+<ul class="subjects">
+  <li><span class="dot" style="background:#E53935"></span>Strategic Management <a href="webcal://batmanhalfpants1.github.io/SEM-4-TT/ipm-nmd.ics">Subscribe</a></li>
+  <li><span class="dot" style="background:#43A047"></span>Financial Management <a href="webcal://batmanhalfpants1.github.io/SEM-4-TT/ipm-ndp.ics">Subscribe</a></li>
+  <li><span class="dot" style="background:#1E88E5"></span>Information Technology for Managers <a href="webcal://batmanhalfpants1.github.io/SEM-4-TT/ipm-plu.ics">Subscribe</a></li>
+  <li><span class="dot" style="background:#8E24AA"></span>Human Resource Management <a href="webcal://batmanhalfpants1.github.io/SEM-4-TT/ipm-amb.ics">Subscribe</a></li>
+  <li><span class="dot" style="background:#FB8C00"></span>Operations Management <a href="webcal://batmanhalfpants1.github.io/SEM-4-TT/ipm-srs.ics">Subscribe</a></li>
+  <li><span class="dot" style="background:#FDD835"></span>Business Research Methods <a href="webcal://batmanhalfpants1.github.io/SEM-4-TT/ipm-sde.ics">Subscribe</a></li>
+  <li><span class="dot" style="background:#6D4C41"></span>Industry and Economic Analysis <a href="webcal://batmanhalfpants1.github.io/SEM-4-TT/ipm-sal.ics">Subscribe</a></li>
+  <li><span class="dot" style="background:#37474F"></span>Sales and Negotiation Workshop <a href="webcal://batmanhalfpants1.github.io/SEM-4-TT/ipm-nrg.ics">Subscribe</a></li>
+</ul>
+<p class="sub">After subscribing, open Calendar &gt; Calendars, tap the (i) next to a subject and pick its colour if it did not come through. Registration, the workshop and the break are only in the combined calendar.</p>
 </body>
 </html>

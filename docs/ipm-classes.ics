@@ -22,7 +22,7 @@ UID:NDP-1-2026-12-08@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261208T061500Z
 DTEND:20261208T073000Z
-SUMMARY:Financial Management - S1 - Prabhu
+SUMMARY:🟩 Financial Management - S1 - Prabhu
 DESCRIPTION:Prof. Nandana Prabhu K P\nBBAT24F04 / NDP\nClass 1 of 36 - 3 cr
  edits
 LOCATION:FF34
@@ -33,7 +33,7 @@ UID:NRG-1-2026-12-08@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261208T090000Z
 DTEND:20261208T101500Z
-SUMMARY:Sales and Negotiation Workshop - S1 - Gopalakrishnan
+SUMMARY:⬛ Sales and Negotiation Workshop - S1 - Gopalakrishnan
 DESCRIPTION:Prof. Narayanan Gopalakrishnan\nBBAT24V98 / NRG\nClass 1 of 24 
  - 2 credits
 LOCATION:FF34
@@ -44,7 +44,7 @@ UID:SDE-1-2026-12-08@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261208T103000Z
 DTEND:20261208T114500Z
-SUMMARY:Business Research Methods - S1 - Sandhiya
+SUMMARY:🟨 Business Research Methods - S1 - Sandhiya
 DESCRIPTION:Prof. Sandhiya E\nBBAT24A04 / SDE\nClass 1 of 36 - 3 credits
 LOCATION:FF34
 STATUS:CONFIRMED
@@ -54,7 +54,7 @@ UID:SRS-1-2026-12-09@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261209T044500Z
 DTEND:20261209T060000Z
-SUMMARY:Operations Management - S1 - Shetty
+SUMMARY:🟧 Operations Management - S1 - Shetty
 DESCRIPTION:Prof. Sham Ranjan K C Shetty\nBBAT24B01 / SRS\nClass 1 of 36 - 
  3 credits
 LOCATION:FF34
@@ -65,7 +65,7 @@ UID:NMD-1-2026-12-09@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261209T061500Z
 DTEND:20261209T073000Z
-SUMMARY:Strategic Management - S1 - Naseef
+SUMMARY:🟥 Strategic Management - S1 - Naseef
 DESCRIPTION:Prof. Mohemmad Naseef P\nBBAT24S96 / NMD\nClass 1 of 36 - 3 cre
  dits
 LOCATION:FF34
@@ -86,7 +86,7 @@ UID:SAL-1-2026-12-09@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261209T090000Z
 DTEND:20261209T101500Z
-SUMMARY:Industry and Economic Analysis - S1 - Agarwal
+SUMMARY:🟫 Industry and Economic Analysis - S1 - Agarwal
 DESCRIPTION:Prof. Sarthak Agarwal\nBBAT24E97 / SAL\nClass 1 of 24 - 2 credi
  ts
 LOCATION:FF34
@@ -97,7 +97,7 @@ UID:AMB-1-2026-12-09@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261209T103000Z
 DTEND:20261209T114500Z
-SUMMARY:Human Resource Management - S1 - Basant
+SUMMARY:🟪 Human Resource Management - S1 - Basant
 DESCRIPTION:Prof. Anmol Basant\nBBAT24H02 / AMB\nClass 1 of 36 - 3 credits
 LOCATION:FF34
 STATUS:CONFIRMED
@@ -107,7 +107,7 @@ UID:SDE-2-2026-12-10@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261210T044500Z
 DTEND:20261210T060000Z
-SUMMARY:Business Research Methods - S2 - Sandhiya
+SUMMARY:🟨 Business Research Methods - S2 - Sandhiya
 DESCRIPTION:Prof. Sandhiya E\nBBAT24A04 / SDE\nClass 2 of 36 - 3 credits
 LOCATION:FF34
 STATUS:CONFIRMED
@@ -117,7 +117,7 @@ UID:NDP-2-2026-12-10@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261210T061500Z
 DTEND:20261210T073000Z
-SUMMARY:Financial Management - S2 - Prabhu
+SUMMARY:🟩 Financial Management - S2 - Prabhu
 DESCRIPTION:Prof. Nandana Prabhu K P\nBBAT24F04 / NDP\nClass 2 of 36 - 3 cr
  edits
 LOCATION:FF34
@@ -128,7 +128,7 @@ UID:PLU-1-2026-12-10@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261210T090000Z
 DTEND:20261210T101500Z
-SUMMARY:Information Technology for Managers - S1 - Upadhyaya
+SUMMARY:🟦 Information Technology for Managers - S1 - Upadhyaya
 DESCRIPTION:Prof. Pallavi Upadhyaya\nBBAT24C99 / PLU\nClass 1 of 36 - 3 cre
  dits
 LOCATION:FF34
@@ -139,7 +139,7 @@ UID:SRS-2-2026-12-10@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261210T103000Z
 DTEND:20261210T114500Z
-SUMMARY:Operations Management - S2 - Shetty
+SUMMARY:🟧 Operations Management - S2 - Shetty
 DESCRIPTION:Prof. Sham Ranjan K C Shetty\nBBAT24B01 / SRS\nClass 2 of 36 - 
  3 credits
 LOCATION:FF34
@@ -150,7 +150,7 @@ UID:SAL-2-2026-12-11@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261211T044500Z
 DTEND:20261211T060000Z
-SUMMARY:Industry and Economic Analysis - S2 - Agarwal
+SUMMARY:🟫 Industry and Economic Analysis - S2 - Agarwal
 DESCRIPTION:Prof. Sarthak Agarwal\nBBAT24E97 / SAL\nClass 2 of 24 - 2 credi
  ts
 LOCATION:FF34
@@ -161,7 +161,7 @@ UID:NMD-2-2026-12-11@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261211T061500Z
 DTEND:20261211T073000Z
-SUMMARY:Strategic Management - S2 - Naseef
+SUMMARY:🟥 Strategic Management - S2 - Naseef
 DESCRIPTION:Prof. Mohemmad Naseef P\nBBAT24S96 / NMD\nClass 2 of 36 - 3 cre
  dits
 LOCATION:FF34
@@ -172,7 +172,7 @@ UID:NRG-2-2026-12-11@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261211T090000Z
 DTEND:20261211T101500Z
-SUMMARY:Sales and Negotiation Workshop - S2 - Gopalakrishnan
+SUMMARY:⬛ Sales and Negotiation Workshop - S2 - Gopalakrishnan
 DESCRIPTION:Prof. Narayanan Gopalakrishnan\nBBAT24V98 / NRG\nClass 2 of 24 
  - 2 credits
 LOCATION:FF34
@@ -183,7 +183,7 @@ UID:AMB-2-2026-12-11@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261211T103000Z
 DTEND:20261211T114500Z
-SUMMARY:Human Resource Management - S2 - Basant
+SUMMARY:🟪 Human Resource Management - S2 - Basant
 DESCRIPTION:Prof. Anmol Basant\nBBAT24H02 / AMB\nClass 2 of 36 - 3 credits
 LOCATION:FF34
 STATUS:CONFIRMED
@@ -193,7 +193,7 @@ UID:PLU-2-2026-12-12@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261212T044500Z
 DTEND:20261212T060000Z
-SUMMARY:Information Technology for Managers - S2 - Upadhyaya
+SUMMARY:🟦 Information Technology for Managers - S2 - Upadhyaya
 DESCRIPTION:Prof. Pallavi Upadhyaya\nBBAT24C99 / PLU\nClass 2 of 36 - 3 cre
  dits
 LOCATION:FF34
@@ -204,7 +204,7 @@ UID:NDP-3-2026-12-12@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261212T061500Z
 DTEND:20261212T073000Z
-SUMMARY:Financial Management - S3 - Prabhu
+SUMMARY:🟩 Financial Management - S3 - Prabhu
 DESCRIPTION:Prof. Nandana Prabhu K P\nBBAT24F04 / NDP\nClass 3 of 36 - 3 cr
  edits
 LOCATION:FF34
@@ -215,7 +215,7 @@ UID:AMB-3-2026-12-12@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261212T090000Z
 DTEND:20261212T101500Z
-SUMMARY:Human Resource Management - S3 - Basant
+SUMMARY:🟪 Human Resource Management - S3 - Basant
 DESCRIPTION:Prof. Anmol Basant\nBBAT24H02 / AMB\nClass 3 of 36 - 3 credits
 LOCATION:FF34
 STATUS:CONFIRMED
@@ -225,7 +225,7 @@ UID:SDE-3-2026-12-12@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261212T103000Z
 DTEND:20261212T114500Z
-SUMMARY:Business Research Methods - S3 - Sandhiya
+SUMMARY:🟨 Business Research Methods - S3 - Sandhiya
 DESCRIPTION:Prof. Sandhiya E\nBBAT24A04 / SDE\nClass 3 of 36 - 3 credits
 LOCATION:FF34
 STATUS:CONFIRMED
@@ -235,7 +235,7 @@ UID:AMB-4-2026-12-14@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261214T044500Z
 DTEND:20261214T060000Z
-SUMMARY:Human Resource Management - S4 - Basant
+SUMMARY:🟪 Human Resource Management - S4 - Basant
 DESCRIPTION:Prof. Anmol Basant\nBBAT24H02 / AMB\nClass 4 of 36 - 3 credits
 LOCATION:FF34
 STATUS:CONFIRMED
@@ -245,7 +245,7 @@ UID:SDE-4-2026-12-14@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261214T061500Z
 DTEND:20261214T073000Z
-SUMMARY:Business Research Methods - S4 - Sandhiya
+SUMMARY:🟨 Business Research Methods - S4 - Sandhiya
 DESCRIPTION:Prof. Sandhiya E\nBBAT24A04 / SDE\nClass 4 of 36 - 3 credits
 LOCATION:FF34
 STATUS:CONFIRMED
@@ -255,7 +255,7 @@ UID:PLU-3-2026-12-14@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261214T090000Z
 DTEND:20261214T101500Z
-SUMMARY:Information Technology for Managers - S3 - Upadhyaya
+SUMMARY:🟦 Information Technology for Managers - S3 - Upadhyaya
 DESCRIPTION:Prof. Pallavi Upadhyaya\nBBAT24C99 / PLU\nClass 3 of 36 - 3 cre
  dits
 LOCATION:FF34
@@ -266,7 +266,7 @@ UID:NMD-3-2026-12-14@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261214T103000Z
 DTEND:20261214T114500Z
-SUMMARY:Strategic Management - S3 - Naseef
+SUMMARY:🟥 Strategic Management - S3 - Naseef
 DESCRIPTION:Prof. Mohemmad Naseef P\nBBAT24S96 / NMD\nClass 3 of 36 - 3 cre
  dits
 LOCATION:FF34
@@ -277,7 +277,7 @@ UID:SAL-3-2026-12-15@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261215T044500Z
 DTEND:20261215T060000Z
-SUMMARY:Industry and Economic Analysis - S3 - Agarwal
+SUMMARY:🟫 Industry and Economic Analysis - S3 - Agarwal
 DESCRIPTION:Prof. Sarthak Agarwal\nBBAT24E97 / SAL\nClass 3 of 24 - 2 credi
  ts
 LOCATION:FF34
@@ -288,7 +288,7 @@ UID:SRS-3-2026-12-15@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261215T061500Z
 DTEND:20261215T073000Z
-SUMMARY:Operations Management - S3 - Shetty
+SUMMARY:🟧 Operations Management - S3 - Shetty
 DESCRIPTION:Prof. Sham Ranjan K C Shetty\nBBAT24B01 / SRS\nClass 3 of 36 - 
  3 credits
 LOCATION:FF34
@@ -299,7 +299,7 @@ UID:PLU-4-2026-12-15@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261215T090000Z
 DTEND:20261215T101500Z
-SUMMARY:Information Technology for Managers - S4 - Upadhyaya
+SUMMARY:🟦 Information Technology for Managers - S4 - Upadhyaya
 DESCRIPTION:Prof. Pallavi Upadhyaya\nBBAT24C99 / PLU\nClass 4 of 36 - 3 cre
  dits
 LOCATION:FF34
@@ -310,7 +310,7 @@ UID:NRG-3-2026-12-15@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261215T103000Z
 DTEND:20261215T114500Z
-SUMMARY:Sales and Negotiation Workshop - S3 - Gopalakrishnan
+SUMMARY:⬛ Sales and Negotiation Workshop - S3 - Gopalakrishnan
 DESCRIPTION:Prof. Narayanan Gopalakrishnan\nBBAT24V98 / NRG\nClass 3 of 24 
  - 2 credits
 LOCATION:FF34
@@ -321,7 +321,7 @@ UID:NRG-4-2026-12-16@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261216T044500Z
 DTEND:20261216T060000Z
-SUMMARY:Sales and Negotiation Workshop - S4 - Gopalakrishnan
+SUMMARY:⬛ Sales and Negotiation Workshop - S4 - Gopalakrishnan
 DESCRIPTION:Prof. Narayanan Gopalakrishnan\nBBAT24V98 / NRG\nClass 4 of 24 
  - 2 credits
 LOCATION:FF34
@@ -332,7 +332,7 @@ UID:NMD-4-2026-12-16@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261216T061500Z
 DTEND:20261216T073000Z
-SUMMARY:Strategic Management - S4 - Naseef
+SUMMARY:🟥 Strategic Management - S4 - Naseef
 DESCRIPTION:Prof. Mohemmad Naseef P\nBBAT24S96 / NMD\nClass 4 of 36 - 3 cre
  dits
 LOCATION:FF34
@@ -343,7 +343,7 @@ UID:AMB-5-2026-12-16@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261216T090000Z
 DTEND:20261216T101500Z
-SUMMARY:Human Resource Management - S5 - Basant
+SUMMARY:🟪 Human Resource Management - S5 - Basant
 DESCRIPTION:Prof. Anmol Basant\nBBAT24H02 / AMB\nClass 5 of 36 - 3 credits
 LOCATION:FF34
 STATUS:CONFIRMED
@@ -353,7 +353,7 @@ UID:SDE-5-2026-12-16@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261216T103000Z
 DTEND:20261216T114500Z
-SUMMARY:Business Research Methods - S5 - Sandhiya
+SUMMARY:🟨 Business Research Methods - S5 - Sandhiya
 DESCRIPTION:Prof. Sandhiya E\nBBAT24A04 / SDE\nClass 5 of 36 - 3 credits
 LOCATION:FF34
 STATUS:CONFIRMED
@@ -363,7 +363,7 @@ UID:NDP-4-2026-12-17@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261217T044500Z
 DTEND:20261217T060000Z
-SUMMARY:Financial Management - S4 - Prabhu
+SUMMARY:🟩 Financial Management - S4 - Prabhu
 DESCRIPTION:Prof. Nandana Prabhu K P\nBBAT24F04 / NDP\nClass 4 of 36 - 3 cr
  edits
 LOCATION:FF34
@@ -374,7 +374,7 @@ UID:PLU-5-2026-12-17@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261217T061500Z
 DTEND:20261217T073000Z
-SUMMARY:Information Technology for Managers - S5 - Upadhyaya
+SUMMARY:🟦 Information Technology for Managers - S5 - Upadhyaya
 DESCRIPTION:Prof. Pallavi Upadhyaya\nBBAT24C99 / PLU\nClass 5 of 36 - 3 cre
  dits
 LOCATION:FF34
@@ -385,7 +385,7 @@ UID:SRS-4-2026-12-17@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261217T090000Z
 DTEND:20261217T101500Z
-SUMMARY:Operations Management - S4 - Shetty
+SUMMARY:🟧 Operations Management - S4 - Shetty
 DESCRIPTION:Prof. Sham Ranjan K C Shetty\nBBAT24B01 / SRS\nClass 4 of 36 - 
  3 credits
 LOCATION:FF34
@@ -396,7 +396,7 @@ UID:AMB-6-2026-12-17@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261217T103000Z
 DTEND:20261217T114500Z
-SUMMARY:Human Resource Management - S6 - Basant
+SUMMARY:🟪 Human Resource Management - S6 - Basant
 DESCRIPTION:Prof. Anmol Basant\nBBAT24H02 / AMB\nClass 6 of 36 - 3 credits
 LOCATION:FF34
 STATUS:CONFIRMED
@@ -416,7 +416,7 @@ UID:NMD-5-2026-12-18@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261218T090000Z
 DTEND:20261218T101500Z
-SUMMARY:Strategic Management - S5 - Naseef
+SUMMARY:🟥 Strategic Management - S5 - Naseef
 DESCRIPTION:Prof. Mohemmad Naseef P\nBBAT24S96 / NMD\nClass 5 of 36 - 3 cre
  dits
 LOCATION:FF34
@@ -427,7 +427,7 @@ UID:SAL-4-2026-12-18@sem4tt
 DTSTAMP:20260101T000000Z
 DTSTART:20261218T103000Z
 DTEND:20261218T114500Z
-SUMMARY:Industry and Economic Analysis - S4 - Agarwal
+SUMMARY:🟫 Industry and Economic Analysis - S4 - Agarwal
 DESCRIPTION:Prof. Sarthak Agarwal\nBBAT24E97 / SAL\nClass 4 of 24 - 2 credi
  ts
 LOCATION:FF34
